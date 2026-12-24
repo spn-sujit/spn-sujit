@@ -209,11 +209,9 @@ I'm a B.Tech Electronics and Communication Engineering student at **IIIT Sri Cit
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=spn-sujit&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="GitHub contribution activity graph" width="100%"/>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=spn-sujit&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub trophies" width="100%"/>
 
 </div>
 
